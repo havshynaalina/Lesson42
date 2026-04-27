@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: teal;
+        }
+
+        @keyframes kokos {
+            0% {
+                background-color: teal;
+            }
+
+            50% {
+                background-color: yellow;
+                border-radius: 50%;
+            }
+
+            100% {
+                background-color: red;
+                border-radius: 50%;
+
+            }
+        }
+
+
+        .basic-animation {
+            animation-name: kokos;
+            animation-duration: 3s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="box basic-animation"></div>
+
+</body>
+
+</html>
